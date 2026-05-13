@@ -1,0 +1,120 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    background:#000;
+    color:#fff;
+}
+
+header{
+    background:#111;
+    text-align:center;
+    padding:20px;
+    border-bottom:2px solid #C9A23F;
+}
+
+header h1{
+    color:#C9A23F;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    padding:12px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#C9A23F;
+}
+
+main{
+    padding:20px;
+}
+
+h2{
+    text-align:center;
+    color:#C9A23F;
+    margin-bottom:20px;
+}
+
+.contenedor{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+
+.card{
+    background:#1a1a1a;
+    padding:15px;
+    width:250px;
+    border-radius:10px;
+    text-align:center;
+
+    opacity:0;
+    transform:translateY(20px);
+    animation:aparecer 1s forwards;
+}
+
+.card:nth-child(1){ animation-delay:0.2s; }
+.card:nth-child(2){ animation-delay:0.4s; }
+.card:nth-child(3){ animation-delay:0.6s; }
+.card:nth-child(4){ animation-delay:0.8s; }
+
+@keyframes aparecer{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+    transition:0.4s;
+}
+
+.card img:hover{
+    transform:scale(1.1) rotate(2deg);
+}
+
+.card img:active{
+    transform:scale(0.95);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#111;
+    margin-top:20px;
+}
+
+@media (max-width:600px){
+    .contenedor{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    nav{
+        flex-direction:column;
+        align-items:center;
+    }
+}

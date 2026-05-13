@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Contacto - Black Suit Society</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial;
+    background-color:black;
+    color:white;
+}
+
+header{
+    background:#111;
+    padding:15px;
+    text-align:center;
+}
+
+header h1{
+    color:#C9A23F;
+}
+
+nav a{
+    color:white;
+    margin:10px;
+    text-decoration:none;
+    font-weight:bold;
+    transition: color 0.3s;
+}
+
+nav a:hover{
+    color:#C9A23F;
+}
+
+.contenedor{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:80vh;
+}
+
+.perfil{
+    background:#1a1a1a;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    width:300px;
+
+        opacity:0;
+    transform: translateY(30px);
+    animation: aparecer 1s forwards;
+}
+
+.perfil img{
+    width:150px;
+    border-radius:50%;
+    margin-bottom:15px;
+    transition: transform 0.4s;
+}
+
+.perfil img:hover{
+    transform: scale(1.1);
+}
+
+.perfil h2{
+    color:#C9A23F;
+}
+
+.perfil p{
+    margin:10px 0;
+}
+
+@keyframes aparecer{
+    to{
+        opacity:1;
+        transform: translateY(0);
+    }
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#111;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Black Suit Society</h1>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="personajes.html">Personajes</a>
+        <a href="curiosidades.html">Curiosidades</a>
+        <a href="estilo.html">Estilo</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
+<div class="contenedor">
+
+    <div class="perfil">
+        <img src="img/perfil.jpg">
+        <h2>Juan Alverdín</h2>
+        <p>📞 9531065257</p>
+        <p>📧 juanalverdinaguilar@gmail.com</p>
+        <p>Proyecto escolar sobre Peaky Blinders.</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>Proyecto escolar - 2026</p>
+</footer>
+
+</body>
+</html>

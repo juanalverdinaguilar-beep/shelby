@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Estilo - Black Suit Society</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial;
+    background-color:black;
+    color:white;
+}
+
+header{
+    background-color:#111;
+    padding:15px;
+    text-align:center;
+}
+
+header h1{
+    color:#C9A23F;
+}
+
+nav a{
+    color:white;
+    margin:10px;
+    text-decoration:none;
+    font-weight:bold;
+    transition: color 0.3s;
+}
+
+nav a:hover{
+    color:#C9A23F;
+}
+
+section{
+    padding:20px;
+}
+
+.contenedor{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.card{
+    background-color:#1a1a1a;
+    padding:15px;
+    margin:15px;
+    border-radius:10px;
+    text-align:center;
+    width:250px;
+
+    opacity:0;
+    transform: translateY(20px);
+    animation: aparecer 1s forwards;
+}
+
+.card:nth-child(1){ animation-delay: 0.2s; }
+.card:nth-child(2){ animation-delay: 0.4s; }
+.card:nth-child(3){ animation-delay: 0.6s; }
+.card:nth-child(4){ animation-delay: 0.8s; }
+
+@keyframes aparecer{
+    to{
+        opacity:1;
+        transform: translateY(0);
+    }
+}
+
+.card:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+    margin-top:10px;
+    transition: transform 0.4s ease;
+}
+
+.card img:hover{
+    transform: scale(1.1) rotate(2deg);
+}
+
+.card img:active{
+    transform: scale(0.95);
+}
+
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#111;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Black Suit Society</h1>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="personajes.html">Personajes</a>
+        <a href="curiosidades.html">Curiosidades</a>
+        <a href="estilo.html">Estilo</a>
+    </nav>
+</header>
+
+<section>
+    <h2>El estilo de Peaky Blinders</h2>
+
+    <div class="contenedor">
+
+        <div class="card">
+            <h3>Trajes elegantes</h3>
+            <img src="img/estilo1.jpg">
+            <p>Los trajes formales son una característica principal del estilo Shelby.</p>
+        </div>
+
+        <div class="card">
+            <h3>Colores oscuros</h3>
+            <img src="img/estilo2.jpg">
+            <p>Predominan los colores negros, grises y tonos sobrios.</p>
+        </div>
+
+        <div class="card">
+            <h3>Accesorios</h3>
+            <img src="img/estilo3.jpg">
+            <p>Boina, reloj y corbata forman parte del look clásico.</p>
+        </div>
+
+        <div class="card">
+            <h3>Actitud</h3>
+            <img src="img/estilo4.jpg">
+            <p>El estilo no solo es ropa, también es actitud y presencia.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>Proyecto escolar - 2026</p>
+</footer>
+
+</body>
+</html>

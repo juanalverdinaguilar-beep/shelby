@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Curiosidades - Black Suit Society</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial;
+    background-color:black;
+    color:white;
+}
+
+header{
+    background-color:#111;
+    padding:15px;
+    text-align:center;
+}
+
+header h1{
+    color:#C9A23F;
+}
+
+nav a{
+    color:white;
+    margin:10px;
+    text-decoration:none;
+    font-weight:bold;
+    transition: color 0.3s;
+}
+
+nav a:hover{
+    color:#C9A23F;
+}
+
+section{
+    padding:20px;
+}
+
+.contenedor{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.card{
+    background-color:#1a1a1a;
+    padding:15px;
+    margin:15px;
+    border-radius:10px;
+    text-align:center;
+    width:250px;
+
+    opacity:0;
+    transform: translateY(20px);
+    animation: aparecer 1s forwards;
+}
+
+
+.card:nth-child(1){ animation-delay: 0.2s; }
+.card:nth-child(2){ animation-delay: 0.4s; }
+.card:nth-child(3){ animation-delay: 0.6s; }
+.card:nth-child(4){ animation-delay: 0.8s; }
+
+@keyframes aparecer{
+    to{
+        opacity:1;
+        transform: translateY(0);
+    }
+}
+
+.card:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+    margin-top:10px;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#111;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Black Suit Society</h1>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="personajes.html">Personajes</a>
+        <a href="curiosidades.html">Curiosidades</a>
+    </nav>
+</header>
+
+<section>
+    <h2>Curiosidades</h2>
+
+    <div class="contenedor">
+
+        <div class="card">
+            <h3>Origen del nombre</h3>
+            <img src="img/curio1.jpg">
+            <p>El nombre proviene de una banda real de Birmingham.</p>
+        </div>
+
+        <div class="card">
+            <h3>Estilo</h3>
+            <img src="img/curio2.jpg">
+            <p>Los trajes elegantes marcaron tendencia en la moda.</p>
+        </div>
+
+        <div class="card">
+            <h3>Historia</h3>
+            <img src="img/curio3.jpg">
+            <p>Está inspirada en hechos reales con algunos cambios.</p>
+        </div>
+
+        <div class="card">
+            <h3>Popularidad</h3>
+            <img src="img/curio4.jpg">
+            <p>Es una de las series más famosas por su estilo único.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>Proyecto escolar - 2026</p>
+</footer>
+
+</body>
+</html>
